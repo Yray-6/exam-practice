@@ -42,7 +42,7 @@ const QuestionsPage = () => {
     setInfoModalOpen(false);
   };
   const questionsPerPage = 20;
-  const testQuestionCount = 140;
+  const testQuestionCount = Math.min(5, questions.length);
 
   const totalQuestions =
     practiceMode === "test" ? testQuestionCount : questions.length;
@@ -204,7 +204,7 @@ const QuestionsPage = () => {
           Welcome to the Practice Test
         </h2>
         <p className="text-base lg:text-lg text-gray-700 mb-2">
-          This practice test will help you prepare for the CPG exam. Carefully
+          This practice test uses a small set of example questions. Carefully
           read each question and choose the best answer.
         </p>
         <p className="text-base lg:text-lg text-gray-700">
@@ -256,7 +256,7 @@ const QuestionsPage = () => {
               </li>
             </ul>
             <div className="italic w-full xl:text-center p-5 text-xs md:text-sm text-left text-gray-300">
-              Attempt 140 questions chosen at random with a time limit of
+              Attempt a random subset of example questions with a time limit of
               1hr30mins
             </div>
           </div>

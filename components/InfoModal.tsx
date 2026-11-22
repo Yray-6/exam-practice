@@ -24,12 +24,12 @@ const InfoModal = ({ isOpen, onClose }: any) => {
           />
         </div>
         <p className="mb-4">We’ve added a new Test Mode:</p>
-        <p>You can now practice questions in a gamified experience</p>
+        <p>You can now practice with example questions in a gamified experience</p>
         <ul className="list-disc ml-4">
-          <li>140 Questions</li>
+          <li>Random subset of example questions</li>
           <li>1hr30mins Time Limit</li>
-          <li>Questions are randomized to help you prepare for test day</li>
-          <li>Click on the page title -CPG Test Practice Questions- to return to home at any point</li>
+          <li>Questions are randomized each attempt</li>
+          <li>Click on the page title to return to home at any point</li>
         </ul>
         <p className="font-semibold italic">
           NB: If you would still prefer to attempt questions linearly as before,
